@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SynthraLab">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#ffffff"/>
+  <path d="M64 320c72 0 72-128 144-128s72 128 144 128 72-128 144-128" fill="none" stroke="url(#g)" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="128" cy="160" r="10" fill="#111"/>
+  <text x="64" y="440" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="72" fill="#111">S</text>
+</svg>

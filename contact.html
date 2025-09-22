@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim – SynthraLab</title>
+    <meta name="description" content="SynthraLab ile iletişime geçin: hello@synthralab.com – İzmir, Türkiye.">
+    <meta name="theme-color" content="#111111" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="İletişim – SynthraLab" />
+    <meta property="og:description" content="SynthraLab ile iletişime geçin: hello@synthralab.com – İzmir, Türkiye." />
+    <meta property="og:image" content="./assets/og-cover.svg" />
+    <meta property="og:url" content="/contact.html" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="İletişim – SynthraLab" />
+    <meta name="twitter:description" content="SynthraLab ile iletişime geçin: hello@synthralab.com – İzmir, Türkiye." />
+    <meta name="twitter:image" content="./assets/og-cover.svg" />
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./logo.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./logo.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="canonical" href="/contact.html" />
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="synthralab.com" src="https://plausible.io/js/script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">İçeriğe atla</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand" aria-label="SynthraLab Ana Sayfa">
+          <img src="./logo.png" alt="SynthraLab" class="brand-mark" />
+          <span class="brand-text">SynthraLab</span>
+        </a>
+        <nav class="main-nav" aria-label="Birincil Menü">
+          <ul>
+            <li><a href="./index.html">Ana Sayfa</a></li>
+            <li><a href="./services.html">Hizmetler</a></li>
+            <li><a href="./projects.html">Projeler</a></li>
+            <li><a href="./about.html">Hakkımızda</a></li>
+            <li><a href="./contact.html" class="active">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="header-cta">
+          <a class="btn btn-accent" href="#">İletişime Geç</a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container inner">
+        <h1>İletişim</h1>
+        <p>Projenizi konuşalım. Size 24 saat içinde dönüş yaparız.</p>
+      </div>
+    </section>
+
+    <main id="main">
+      <section class="section contact">
+        <div class="container contact-grid">
+          <form class="contact-form" onsubmit="return false" aria-label="İletişim formu">
+            <h2>Bize Yazın</h2>
+            <!-- Honeypot alanı: botları engellemek için -->
+            <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-10000px;opacity:0;height:0;width:0" aria-hidden="true" />
+            <div class="form-row">
+              <label for="name">Ad</label>
+              <input id="name" name="name" type="text" placeholder="Adınız" required />
+            </div>
+            <div class="form-row">
+              <label for="email">E-posta</label>
+              <input id="email" name="email" type="email" placeholder="ornek@mail.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Mesaj</label>
+              <textarea id="message" name="message" rows="6" placeholder="Kısaca ihtiyaçlarınızı anlatın"></textarea>
+            </div>
+            <button class="btn btn-dark" type="submit">Gönder</button>
+          </form>
+          <aside class="contact-info">
+            <h3>İletişim Bilgileri</h3>
+            <ul class="contact-list">
+              <li><strong>Mail:</strong> <a href="mailto:hello@synthralab.com">hello@synthralab.com</a></li>
+              <li><strong>Lokasyon:</strong> İzmir, Türkiye</li>
+              <li class="socials">
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noreferrer noopener">GitHub</a>
+                <a href="https://instagram.com" target="_blank" rel="noreferrer noopener">Instagram</a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" style="background:#fafafa; border-top:1px solid var(--border);">
+        <div class="container">
+          <header class="section-head">
+            <h2>SSS</h2>
+            <p>İletişim ve proje başlangıcı hakkında.</p>
+          </header>
+          <div class="grid grid-2">
+            <article class="card"><h3>Nasıl başlarız?</h3><p>Kısa bir keşif görüşmesiyle kapsamı ve hedefleri belirleriz.</p></article>
+            <article class="card"><h3>Sözleşme ve gizlilik?</h3><p>NDA ve sözleşme ile güvence altına alıyoruz.</p></article>
+            <article class="card"><h3>Ödeme planı?</h3><p>Aşamalı faturalandırma ve milestone planı.</p></article>
+            <article class="card"><h3>İletişim frekansı?</h3><p>Haftalık durum güncellemeleri ve paydaş toplantıları.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-head">
+            <h2>Konum</h2>
+            <p>İzmir, Türkiye'de bulunan ofisimiz</p>
+          </header>
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3124.5!2d27.1428!3d38.4192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbd8a0c8b8b8b8%3A0x8b8b8b8b8b8b8b8b!2zSXptaXIsIFTDvHJraXll!5e0!3m2!1str!2str!4v1234567890123!5m2!1str!2str" 
+              width="100%" 
+              height="400" 
+              style="border:0; border-radius: 12px;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="SynthraLab Konum - İzmir, Türkiye">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="./index.html" class="brand brand-small" aria-label="SynthraLab Ana Sayfa">
+          <img src="./logo.png" alt="SynthraLab" class="brand-mark" />
+          <span class="brand-text">SynthraLab</span>
+        </a>
+        <nav class="footer-nav" aria-label="Alt Menü">
+          <a href="./index.html">Ana Sayfa</a>
+          <a href="./services.html">Hizmetler</a>
+          <a href="./projects.html">Projeler</a>
+          <a href="./about.html">Hakkımızda</a>
+          <a href="./contact.html">İletişim</a>
+        </nav>
+        <div class="copy">2025 SynthraLab – Tüm hakları saklıdır.</div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
